@@ -3,7 +3,8 @@ pipeline {
   stages {
      stage('checkout') {
       steps {
-        git 'https://github.com/pillailakshmi099-ops/html_job.git'
+        // Explicitly specify the main branch here
+        git branch: 'main', url: 'https://github.com/pillailakshmi099-ops/html_job.git'
       }
     }
     stage('publish') {
@@ -15,7 +16,7 @@ pipeline {
              reportDir: '.',
              reportFiles: 'html_page.html',
              reportName: 'MY HTML PAGE'
-       ])
+          ])
       }
     }
   }
