@@ -3,7 +3,7 @@ pipeline {
   stages {
      stage('checkout') {
       steps {
-        git 'https://github.com'
+        git 'https://github.com/pillailakshmi099-ops/html_job.git'
       }
     }
     stage('publish') {
